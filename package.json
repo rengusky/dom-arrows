@@ -1,0 +1,34 @@
+{
+  "name": "dom-arrows",
+  "version": "0.1.0",
+  "description": "Hand-drawn SVG arrows between any two DOM elements",
+  "keywords": ["svg", "arrows", "annotation", "hand-drawn", "sketch", "dom"],
+  "license": "MIT",
+  "author": "Achu Ranga <harisri.rs@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harisri-rs/dom-arrows"
+  },
+  "main":   "dist/arrows.umd.js",
+  "module": "dist/arrows.esm.js",
+  "unpkg":  "dist/arrows.umd.js",
+  "jsdelivr":"dist/arrows.umd.js",
+  "exports": {
+    ".": {
+      "import":  "./dist/arrows.esm.js",
+      "require": "./dist/arrows.umd.js"
+    }
+  },
+  "files": ["dist", "src"],
+  "sideEffects": false,
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "dev":   "rollup -c -w",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "rollup": "^4.0.0",
+    "@rollup/plugin-terser": "^0.4.4"
+  }
+}
